@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XMLDB PATH="local/notificacionespro/db" VERSION="20261218" COMMENT="Notificaciones Pro">
+<TABLES>
+<TABLE NAME="local_notificacionespro_cfg" COMMENT="Notification cfg">
+<FIELDS>
+<FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true"/>
+<FIELD NAME="courseid" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false"/>
+<FIELD NAME="options" TYPE="text" NOTNULL="true" SEQUENCE="false"/>
+</FIELDS>
+<KEYS><KEY NAME="primary" TYPE="primary" FIELDS="id"/></KEYS>
+<INDEXES><INDEX NAME="uniquecfg" UNIQUE="true" FIELDS="courseid"/></INDEXES>
+</TABLE>
+<TABLE NAME="local_notificacionespro_log" COMMENT="Notification log">
+<FIELDS>
+<FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true"/>
+<FIELD NAME="userid" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false"/>
+<FIELD NAME="courseid" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false"/>
+<FIELD NAME="kind" TYPE="char" LENGTH="80" NOTNULL="true" SEQUENCE="false"/>
+<FIELD NAME="channel" TYPE="char" LENGTH="80" NOTNULL="true" SEQUENCE="false"/>
+<FIELD NAME="stamp" TYPE="char" LENGTH="80" NOTNULL="true" SEQUENCE="false"/>
+<FIELD NAME="status" TYPE="char" LENGTH="80" NOTNULL="true" SEQUENCE="false"/>
+<FIELD NAME="timecreated" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false"/>
+</FIELDS>
+<KEYS><KEY NAME="primary" TYPE="primary" FIELDS="id"/></KEYS>
+<INDEXES><INDEX NAME="uniquelog" UNIQUE="true" FIELDS="stamp"/><INDEX NAME="history" UNIQUE="false" FIELDS="courseid, timecreated"/></INDEXES>
+</TABLE>
+<TABLE NAME="local_notificacionespro_seen" COMMENT="Notification seen">
+<FIELDS>
+<FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true"/>
+<FIELD NAME="userid" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false"/>
+<FIELD NAME="courseid" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false"/>
+<FIELD NAME="lastseen" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false"/>
+</FIELDS>
+<KEYS><KEY NAME="primary" TYPE="primary" FIELDS="id"/></KEYS>
+<INDEXES><INDEX NAME="uniqueseen" UNIQUE="true" FIELDS="userid, courseid"/></INDEXES>
+</TABLE>
+</TABLES></XMLDB>

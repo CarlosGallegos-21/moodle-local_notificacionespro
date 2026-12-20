@@ -1,0 +1,63 @@
+#np-modal,#np-live-model{--np-p:#086b63;--np-h:#10334b;--np-a:#32c3a0;--np-on:#fff;--np-text:#fff;--np-ink:#152d40;--np-muted:#526678;color:var(--np-ink);font:14px/1.45 system-ui,sans-serif;background:white;border:none;border-radius:22px;box-shadow:0 20px 80px #071e3240;text-align:left;overflow:hidden;box-sizing:border-box;isolation:isolate;container-type:inline-size;color-scheme:light}
+#np-modal{position:fixed;inset:0;margin:auto;padding:0;width:min(600px,94vw);max-width:94vw;max-height:90vh;max-height:90dvh;outline:none}
+#np-modal:not([open]){display:none}
+#np-modal[open],#np-live-model{display:flex;flex-direction:column}
+#np-modal::backdrop{background:rgba(6,22,40,.6);backdrop-filter:blur(4px)}
+#np-live-model{width:100%;max-width:600px;box-shadow:0 5px 26px #11283716;border:1px solid #dbe4ea;margin:0 auto}
+:is(#np-modal,#np-live-model) *{box-sizing:border-box}
+:is(#np-modal,#np-live-model) [hidden]{display:none!important}
+:is(#np-modal,#np-live-model) :is(button,a){font:inherit;text-decoration:none;cursor:pointer;line-height:1.3;transition:background-color .15s,box-shadow .15s}
+:is(#np-modal,#np-live-model) :is(button,a):focus-visible{outline:3px solid #3b91f8;outline-offset:2px}
+:is(#np-modal,#np-live-model) svg{display:block;flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8}
+:is(#np-modal,#np-live-model) .np-hero{position:relative;isolation:isolate;overflow:hidden;background:var(--np-h);color:var(--np-text);padding:24px 28px 25px;flex:none}
+:is(#np-modal,#np-live-model) .np-hero:before{content:'';position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 100% 100%,var(--np-a),transparent 70%);opacity:.24}
+:is(#np-modal,#np-live-model) .np-hero:after{content:'';width:210px;height:210px;border:1px solid currentColor;border-radius:50%;position:absolute;right:-94px;top:4px;opacity:.13;box-shadow:0 0 0 22px var(--np-h),0 0 0 23px currentColor,0 0 0 45px var(--np-h),0 0 0 46px currentColor;z-index:-1}
+:is(#np-modal,#np-live-model) .np-brandline{display:flex;align-items:center;gap:11px;margin-right:40px;font-size:11px;letter-spacing:.13em;font-weight:700}
+:is(#np-modal,#np-live-model) .np-brandline img{max-width:150px;max-height:48px;padding:5px 9px;background:white;border-radius:8px;object-fit:contain}
+:is(#np-modal,#np-live-model) .np-hero h2{color:inherit;font:750 28px/1.15 system-ui,sans-serif;letter-spacing:-.03em;margin:16px 0 4px;overflow-wrap:anywhere}
+:is(#np-modal,#np-live-model) .np-hero p{margin:0;color:inherit;font-size:15px;opacity:.94}
+:is(#np-modal,#np-live-model) .np-x{position:absolute;right:20px;top:18px;display:grid;place-items:center;border:1px solid #ffffff40;color:inherit;background:#ffffff16;border-radius:50%;width:34px;height:34px;padding:0}
+:is(#np-modal,#np-live-model) .np-x:hover{background:#ffffff40}
+:is(#np-modal,#np-live-model) .np-content{overflow:auto;min-height:0;overscroll-behavior:contain;padding:0 26px;background:#fff}
+:is(#np-modal,#np-live-model) .np-unit{margin:0;padding:22px 0 9px}
+:is(#np-modal,#np-live-model) .np-unit+.np-unit{border-top:2px solid #dfe7ed}
+:is(#np-modal,#np-live-model) .np-heading{display:flex;align-items:center;justify-content:space-between;gap:14px}
+:is(#np-modal,#np-live-model) h3{font:700 16px/1.35 system-ui,sans-serif;color:var(--np-ink);margin:0;letter-spacing:-.015em;overflow-wrap:anywhere}
+:is(#np-modal,#np-live-model) .np-number{font-size:14px;font-weight:750;white-space:nowrap}
+:is(#np-modal,#np-live-model) .np-track{height:7px;overflow:hidden;background:#e9eef3;border-radius:8px;margin:11px 0 16px}
+:is(#np-modal,#np-live-model) .np-track i{background:var(--np-a);height:100%;display:block;border-radius:8px}
+:is(#np-modal,#np-live-model) .np-task{display:flex;align-items:center;gap:13px;min-width:0;padding:14px 0;border-top:1px solid #e6edf2}
+:is(#np-modal,#np-live-model) .np-task>div{flex:1;min-width:0;overflow-wrap:anywhere}
+:is(#np-modal,#np-live-model) .np-task b{font-size:14px;color:var(--np-ink);font-weight:650}
+:is(#np-modal,#np-live-model) .np-meta{display:flex;align-items:center;gap:6px 9px;flex-wrap:wrap;margin-top:5px;color:var(--np-muted);font-size:12px}
+:is(#np-modal,#np-live-model) .np-tag{font-size:11px;font-weight:650;padding:2px 7px;border-radius:6px}
+:is(#np-modal,#np-live-model) .np-task{--tag:#235d91;--tint:#e9f3ff}
+:is(#np-modal,#np-live-model) .np-task.late{--tag:#ad3138;--tint:#fff0f1}
+:is(#np-modal,#np-live-model) .np-task.soon{--tag:#924d0a;--tint:#fff2db}
+:is(#np-modal,#np-live-model) :is(.np-tag,.np-symbol){color:var(--tag);background:var(--tint)}
+:is(#np-modal,#np-live-model) .np-symbol{border-radius:12px;display:grid;place-items:center;width:40px;height:40px;flex:none}
+:is(#np-modal,#np-live-model) :is(.np-open,.np-action){display:inline-flex;justify-content:center;align-items:center;gap:7px;border:1px solid #dbe4ea;background:white;border-radius:10px;color:var(--np-ink);padding:10px 13px;font-weight:650;font-size:13px}
+:is(#np-modal,#np-live-model) .np-open{padding:8px 11px}
+:is(#np-modal,#np-live-model) .np-open svg{width:15px}
+:is(#np-modal,#np-live-model) :is(.np-open,.np-action):hover{background:#f2f7fa;border-color:var(--np-p)}
+:is(#np-modal,#np-live-model) .np-bottom{border-top:1px solid #dfe8ed;padding:16px 26px;background:#f8fafc;flex:none}
+:is(#np-modal,#np-live-model) .np-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+:is(#np-modal,#np-live-model) .np-main{background:var(--np-p);color:var(--np-on);border-color:transparent}
+:is(#np-modal,#np-live-model) .np-main:hover{background:var(--np-p);filter:brightness(.94)}
+:is(#np-modal,#np-live-model) .np-options{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+:is(#np-modal,#np-live-model) .np-options .np-action{flex:auto;padding:8px 9px}
+:is(#np-modal,#np-live-model) .np-message:not(:empty){margin-top:9px;font-size:13px}
+@container(max-width:475px){
+:is(#np-modal,#np-live-model) .np-hero{padding:18px}
+:is(#np-modal,#np-live-model) .np-hero h2{font-size:23px;margin-top:10px}
+:is(#np-modal,#np-live-model) .np-content{padding:0 15px}
+:is(#np-modal,#np-live-model) .np-unit{padding:15px 0 4px}
+:is(#np-modal,#np-live-model) .np-bottom{padding:12px 14px}
+:is(#np-modal,#np-live-model) .np-controls{display:grid;grid-template-columns:1fr;gap:7px}
+:is(#np-modal,#np-live-model) .np-task{gap:8px;padding:11px 0}
+:is(#np-modal,#np-live-model) .np-symbol,:is(#np-modal,#np-live-model) .np-open svg{display:none}
+:is(#np-modal,#np-live-model) .np-open{padding:9px}
+:is(#np-modal,#np-live-model) .np-brandline{font-size:10px;flex-wrap:wrap;gap:6px}
+:is(#np-modal,#np-live-model) .np-brandline img{max-height:36px;max-width:115px}
+}
+@media(max-height:540px){#np-modal[open]{display:block;overflow:auto}#np-modal .np-content{overflow:visible}#np-modal .np-hero{padding:12px 18px}#np-modal .np-hero h2{margin-top:8px;font-size:20px}}
